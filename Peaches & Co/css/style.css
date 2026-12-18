@@ -257,3 +257,35 @@ footer {
         font-size: 36px;
     }
 }
+
+/* PEACHES & CO SHOP PAGE */
+
+.shop-hero {
+    background: linear-gradient(135deg, #f9dfe0, #fff0e5, #f5d4d0);
+    text-align: center;
+    padding: 90px 20px;
+    border-radius: 0 0 45px 45px;
+}
+
+.eyebrow {
+    color: #a65f68;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.shop-hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    color: #573b3d;
+    margin: 20px 0;
+}
+
+.shop-hero h1 span {
+    color: #c47780;
+    font-style: italic;
+}
+
+.shop-hero p {
+    color: #795b5d;
+    line-height: 1.8;
+}
